@@ -1,0 +1,31 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+
+# FastF1 cache - large, regenerable, don't commit
+data/cache/
+Cache/
+
+# Generated outputs - regenerable from code
+outputs/
+*.png
+*.jpg
+*.jpeg
+
+# Jupyter (if you end up using notebooks)
+.ipynb_checkpoints/
+
+# Environment/secrets
+.env
+*.env.local
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# IDE settings (optional - some people like committing shared VS Code settings)
+.vscode/
